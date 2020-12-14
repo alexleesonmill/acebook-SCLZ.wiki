@@ -1,3 +1,3 @@
 ## Homepage
 
-![Rough homepage mockup](https://imgur.com/a/st5OctN)
+![Rough homepage mockup](//imgur.com/a/st5OctN)
