@@ -20,19 +20,19 @@ I want to be able to log out
 
 ## Update:
 
-As a user,
- So my friends can find me
-I want to be able to update my name
-
-As a user,
-So I can use newer emails
-I want to be able to update my email address
-
-As a user,
-So I can keep my account secure
-I want to be able to change my password while logged in
+As a user,  
+ So my friends can find me  
+I want to be able to update my name  
 
 As a user,  
+So I can use newer emails  
+I want to be able to update my email address  
+
+As a user,  
+So I can keep my account secure  
+I want to be able to change my password while logged in  
+
+As a user,   
 So I can always get into my account  
 I want to be able to change my password if I have forgotten it  
 
